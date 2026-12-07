@@ -45,6 +45,7 @@
             Update = new Button();
             Search = new Button();
             TotalPatient = new TextBox();
+            label1 = new Label();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             SuspendLayout();
             // 
@@ -185,17 +186,28 @@
             // 
             // TotalPatient
             // 
-            TotalPatient.Location = new Point(175, 378);
+            TotalPatient.Location = new Point(182, 389);
             TotalPatient.Multiline = true;
             TotalPatient.Name = "TotalPatient";
             TotalPatient.PlaceholderText = "Total Patient";
             TotalPatient.Size = new Size(221, 34);
             TotalPatient.TabIndex = 6;
             // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI", 12F);
+            label1.Location = new Point(57, 385);
+            label1.Name = "label1";
+            label1.Size = new Size(119, 28);
+            label1.TabIndex = 7;
+            label1.Text = "Total Patient";
+            // 
             // PatientRecords
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
+            Controls.Add(label1);
             Controls.Add(TotalPatient);
             Controls.Add(Search);
             Controls.Add(Update);
@@ -230,5 +242,6 @@
         private DataGridViewTextBoxColumn Reasonpatient;
         private DataGridViewTextBoxColumn Totalbalancepatient;
         private TextBox TotalPatient;
+        private Label label1;
     }
 }
