@@ -21,7 +21,7 @@ namespace ProjectPasar
 
         
         }
-      public  string FileName = "StaffAccounts.json";
+      public  string FileName = "StaffAccount.json";
         List<Staff> list = new List<Staff>();
         
         public List<Staff> LoadStaff()

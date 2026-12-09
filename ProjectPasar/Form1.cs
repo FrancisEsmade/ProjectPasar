@@ -65,7 +65,7 @@ namespace ProjectPasar
 
         List<PatientProperties> list = new List<PatientProperties>();
 
-        string FileName = "CareTrust.json";
+        string FileName = "CareTrust1.json";
 
 
         public List<PatientProperties> LoadPatient()
@@ -221,6 +221,7 @@ namespace ProjectPasar
             contactnumber.Clear();
             reason.Clear();
             PatientID.Clear();
+            address.Clear();
             male.Checked = false;
             female.Checked = false;
         }

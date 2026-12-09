@@ -186,6 +186,7 @@
             // 
             // TotalPatient
             // 
+            TotalPatient.Enabled = false;
             TotalPatient.Location = new Point(182, 389);
             TotalPatient.Multiline = true;
             TotalPatient.Name = "TotalPatient";

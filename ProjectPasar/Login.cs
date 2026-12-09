@@ -27,11 +27,23 @@ namespace ProjectPasar
            
            
         }
-        string FileName = "StaffAccounts.json";
+
+        public List<Staff> LoadStaff()
+        {
+            if (File.Exists(FileName))
+            {
+                string read = File.ReadAllText(FileName);
+                list = JsonSerializer.Deserialize<List<Staff>>(read);
+            }
+            return list;
+        }
+
+        string FileName = "StaffAccount.json";
         List<Staff> list = new List<Staff>();
         private void loginbtn_Click(object sender, EventArgs e)
         {
 
+            list = LoadStaff();
             if (string.IsNullOrEmpty(UserNameLogin.Text) || string.IsNullOrEmpty(PasswordLogin.Text))
             {
 
