@@ -14,7 +14,7 @@ namespace ProjectPasar
 {
     public partial class PatientRecords : UserControl
     {
-        public string FileName = "CareTrust1.json";
+        public string FileName = "CareTrust.json";
         List<PatientProperties> list = new List<PatientProperties>();
         public PatientRecords()
         {

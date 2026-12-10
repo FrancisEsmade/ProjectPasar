@@ -65,7 +65,7 @@ namespace ProjectPasar
 
         List<PatientProperties> list = new List<PatientProperties>();
 
-        string FileName = "CareTrust1.json";
+        string FileName = "CareTrust.json";
 
 
         public List<PatientProperties> LoadPatient()
