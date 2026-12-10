@@ -28,136 +28,45 @@
         /// </summary>
         private void InitializeComponent()
         {
-            dataGridView1 = new DataGridView();
-            Fullnamepatient = new DataGridViewTextBoxColumn();
-            Agepatient = new DataGridViewTextBoxColumn();
-            Birthdatepatient = new DataGridViewTextBoxColumn();
-            Genderpatient = new DataGridViewTextBoxColumn();
-            Civilstatuspatient = new DataGridViewTextBoxColumn();
-            Addresspatient = new DataGridViewTextBoxColumn();
-            Contactpatient = new DataGridViewTextBoxColumn();
-            Dateandtimepatient = new DataGridViewTextBoxColumn();
-            Reasonpatient = new DataGridViewTextBoxColumn();
-            Totalbalancepatient = new DataGridViewTextBoxColumn();
             Delete = new Button();
-            Add = new Button();
             SearchBar = new TextBox();
             Update = new Button();
             Search = new Button();
             label1 = new Label();
             Totalpatient = new Label();
             panel1 = new Panel();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            dataGridView1 = new DataGridView();
+            IDpatient = new DataGridViewTextBoxColumn();
+            Fullnamepatient = new DataGridViewTextBoxColumn();
+            Agepatient = new DataGridViewTextBoxColumn();
+            Bithdatepatient = new DataGridViewTextBoxColumn();
+            Genderpatient = new DataGridViewTextBoxColumn();
+            Civilstatuspatient = new DataGridViewTextBoxColumn();
+            Addresspatient = new DataGridViewTextBoxColumn();
+            Contactnumberpatient = new DataGridViewTextBoxColumn();
+            Reasonpatient = new DataGridViewTextBoxColumn();
+            dataGridView2 = new DataGridView();
+            IDpay = new DataGridViewTextBoxColumn();
+            Fullnamepay = new DataGridViewTextBoxColumn();
+            Status = new DataGridViewTextBoxColumn();
+            Totalbalance = new DataGridViewTextBoxColumn();
+            Updatepay = new Button();
+            Addpay = new Button();
+            Deletepay = new Button();
             panel1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridView2).BeginInit();
             SuspendLayout();
-            // 
-            // dataGridView1
-            // 
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Columns.AddRange(new DataGridViewColumn[] { Fullnamepatient, Agepatient, Birthdatepatient, Genderpatient, Civilstatuspatient, Addresspatient, Contactpatient, Dateandtimepatient, Reasonpatient, Totalbalancepatient });
-            dataGridView1.Location = new Point(20, 142);
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.RowHeadersWidth = 51;
-            dataGridView1.Size = new Size(1302, 165);
-            dataGridView1.TabIndex = 0;
-          
-            // 
-            // Fullnamepatient
-            // 
-            Fullnamepatient.HeaderText = "Full name";
-            Fullnamepatient.MinimumWidth = 6;
-            Fullnamepatient.Name = "Fullnamepatient";
-            Fullnamepatient.ReadOnly = true;
-            Fullnamepatient.Width = 125;
-            // 
-            // Agepatient
-            // 
-            Agepatient.HeaderText = "Age";
-            Agepatient.MinimumWidth = 6;
-            Agepatient.Name = "Agepatient";
-            Agepatient.ReadOnly = true;
-            Agepatient.Width = 125;
-            // 
-            // Birthdatepatient
-            // 
-            Birthdatepatient.HeaderText = "Birthdate";
-            Birthdatepatient.MinimumWidth = 6;
-            Birthdatepatient.Name = "Birthdatepatient";
-            Birthdatepatient.ReadOnly = true;
-            Birthdatepatient.Width = 125;
-            // 
-            // Genderpatient
-            // 
-            Genderpatient.HeaderText = "Gender";
-            Genderpatient.MinimumWidth = 6;
-            Genderpatient.Name = "Genderpatient";
-            Genderpatient.ReadOnly = true;
-            Genderpatient.Width = 125;
-            // 
-            // Civilstatuspatient
-            // 
-            Civilstatuspatient.HeaderText = "Civil Status";
-            Civilstatuspatient.MinimumWidth = 6;
-            Civilstatuspatient.Name = "Civilstatuspatient";
-            Civilstatuspatient.ReadOnly = true;
-            Civilstatuspatient.Width = 125;
-            // 
-            // Addresspatient
-            // 
-            Addresspatient.HeaderText = "Address";
-            Addresspatient.MinimumWidth = 6;
-            Addresspatient.Name = "Addresspatient";
-            Addresspatient.ReadOnly = true;
-            Addresspatient.Width = 125;
-            // 
-            // Contactpatient
-            // 
-            Contactpatient.HeaderText = "Contact";
-            Contactpatient.MinimumWidth = 6;
-            Contactpatient.Name = "Contactpatient";
-            Contactpatient.ReadOnly = true;
-            Contactpatient.Width = 125;
-            // 
-            // Dateandtimepatient
-            // 
-            Dateandtimepatient.HeaderText = "Date and Time";
-            Dateandtimepatient.MinimumWidth = 6;
-            Dateandtimepatient.Name = "Dateandtimepatient";
-            Dateandtimepatient.ReadOnly = true;
-            Dateandtimepatient.Width = 125;
-            // 
-            // Reasonpatient
-            // 
-            Reasonpatient.HeaderText = "Reason";
-            Reasonpatient.MinimumWidth = 6;
-            Reasonpatient.Name = "Reasonpatient";
-            Reasonpatient.ReadOnly = true;
-            Reasonpatient.Width = 125;
-            // 
-            // Totalbalancepatient
-            // 
-            Totalbalancepatient.HeaderText = "Total balance";
-            Totalbalancepatient.MinimumWidth = 6;
-            Totalbalancepatient.Name = "Totalbalancepatient";
-            Totalbalancepatient.Width = 125;
             // 
             // Delete
             // 
-            Delete.Location = new Point(1162, 385);
+            Delete.Location = new Point(1306, 56);
             Delete.Name = "Delete";
             Delete.Size = new Size(94, 29);
             Delete.TabIndex = 1;
             Delete.Text = "Delete";
             Delete.UseVisualStyleBackColor = true;
-            // 
-            // Add
-            // 
-            Add.Location = new Point(962, 385);
-            Add.Name = "Add";
-            Add.Size = new Size(94, 29);
-            Add.TabIndex = 2;
-            Add.Text = "Add";
-            Add.UseVisualStyleBackColor = true;
+            Delete.Click += Delete_Click;
             // 
             // SearchBar
             // 
@@ -170,12 +79,13 @@
             // 
             // Update
             // 
-            Update.Location = new Point(1062, 385);
+            Update.Location = new Point(1194, 59);
             Update.Name = "Update";
             Update.Size = new Size(94, 29);
             Update.TabIndex = 4;
             Update.Text = "Update";
             Update.UseVisualStyleBackColor = true;
+            Update.Click += Update_Click;
             // 
             // Search
             // 
@@ -185,12 +95,13 @@
             Search.TabIndex = 5;
             Search.Text = "Search";
             Search.UseVisualStyleBackColor = true;
+            Search.Click += Search_Click;
             // 
             // label1
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 12F);
-            label1.Location = new Point(18, 52);
+            label1.Location = new Point(28, 32);
             label1.Name = "label1";
             label1.Size = new Size(128, 28);
             label1.TabIndex = 7;
@@ -200,7 +111,7 @@
             // Totalpatient
             // 
             Totalpatient.AutoSize = true;
-            Totalpatient.Location = new Point(175, 60);
+            Totalpatient.Location = new Point(176, 40);
             Totalpatient.Name = "Totalpatient";
             Totalpatient.Size = new Size(45, 20);
             Totalpatient.TabIndex = 8;
@@ -212,53 +123,206 @@
             panel1.BackColor = Color.Transparent;
             panel1.Controls.Add(Totalpatient);
             panel1.Controls.Add(label1);
-            panel1.Location = new Point(34, 361);
+            panel1.Location = new Point(677, 398);
             panel1.Name = "panel1";
-            panel1.Size = new Size(310, 177);
+            panel1.Size = new Size(310, 106);
             panel1.TabIndex = 9;
+            panel1.Paint += panel1_Paint;
+            // 
+            // dataGridView1
+            // 
+            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridView1.Columns.AddRange(new DataGridViewColumn[] { IDpatient, Fullnamepatient, Agepatient, Bithdatepatient, Genderpatient, Civilstatuspatient, Addresspatient, Contactnumberpatient, Reasonpatient });
+            dataGridView1.Location = new Point(20, 179);
+            dataGridView1.Name = "dataGridView1";
+            dataGridView1.RowHeadersWidth = 51;
+            dataGridView1.Size = new Size(1552, 188);
+            dataGridView1.TabIndex = 10;
+            dataGridView1.CellContentClick += dataGridView1_CellContentClick;
+            // 
+            // IDpatient
+            // 
+            IDpatient.HeaderText = "ID";
+            IDpatient.MinimumWidth = 6;
+            IDpatient.Name = "IDpatient";
+            IDpatient.Width = 70;
+            // 
+            // Fullnamepatient
+            // 
+            Fullnamepatient.HeaderText = "Full Name";
+            Fullnamepatient.MinimumWidth = 6;
+            Fullnamepatient.Name = "Fullnamepatient";
+            Fullnamepatient.Width = 200;
+            // 
+            // Agepatient
+            // 
+            Agepatient.HeaderText = "Age";
+            Agepatient.MinimumWidth = 6;
+            Agepatient.Name = "Agepatient";
+            Agepatient.Width = 60;
+            // 
+            // Bithdatepatient
+            // 
+            Bithdatepatient.HeaderText = "Birth Date";
+            Bithdatepatient.MinimumWidth = 6;
+            Bithdatepatient.Name = "Bithdatepatient";
+            Bithdatepatient.Width = 170;
+            // 
+            // Genderpatient
+            // 
+            Genderpatient.HeaderText = "Gender";
+            Genderpatient.MinimumWidth = 6;
+            Genderpatient.Name = "Genderpatient";
+            Genderpatient.Width = 125;
+            // 
+            // Civilstatuspatient
+            // 
+            Civilstatuspatient.HeaderText = "Civil Status";
+            Civilstatuspatient.MinimumWidth = 6;
+            Civilstatuspatient.Name = "Civilstatuspatient";
+            Civilstatuspatient.Width = 125;
+            // 
+            // Addresspatient
+            // 
+            Addresspatient.HeaderText = "Home Address";
+            Addresspatient.MinimumWidth = 6;
+            Addresspatient.Name = "Addresspatient";
+            Addresspatient.Width = 300;
+            // 
+            // Contactnumberpatient
+            // 
+            Contactnumberpatient.HeaderText = "Contact Number";
+            Contactnumberpatient.MinimumWidth = 6;
+            Contactnumberpatient.Name = "Contactnumberpatient";
+            Contactnumberpatient.Width = 150;
+            // 
+            // Reasonpatient
+            // 
+            Reasonpatient.HeaderText = "Reason";
+            Reasonpatient.MinimumWidth = 6;
+            Reasonpatient.Name = "Reasonpatient";
+            Reasonpatient.Width = 300;
+            // 
+            // dataGridView2
+            // 
+            dataGridView2.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridView2.Columns.AddRange(new DataGridViewColumn[] { IDpay, Fullnamepay, Status, Totalbalance });
+            dataGridView2.Location = new Point(20, 398);
+            dataGridView2.Name = "dataGridView2";
+            dataGridView2.RowHeadersWidth = 51;
+            dataGridView2.Size = new Size(651, 188);
+            dataGridView2.TabIndex = 11;
+            dataGridView2.CellContentClick += dataGridView2_CellContentClick;
+            // 
+            // IDpay
+            // 
+            IDpay.HeaderText = "ID";
+            IDpay.MinimumWidth = 6;
+            IDpay.Name = "IDpay";
+            IDpay.Width = 125;
+            // 
+            // Fullnamepay
+            // 
+            Fullnamepay.HeaderText = "Full Name";
+            Fullnamepay.MinimumWidth = 6;
+            Fullnamepay.Name = "Fullnamepay";
+            Fullnamepay.Width = 200;
+            // 
+            // Status
+            // 
+            Status.HeaderText = "Status";
+            Status.MinimumWidth = 6;
+            Status.Name = "Status";
+            Status.Width = 125;
+            // 
+            // Totalbalance
+            // 
+            Totalbalance.HeaderText = "Total Balance";
+            Totalbalance.MinimumWidth = 6;
+            Totalbalance.Name = "Totalbalance";
+            Totalbalance.Width = 150;
+            // 
+            // Updatepay
+            // 
+            Updatepay.Location = new Point(177, 628);
+            Updatepay.Name = "Updatepay";
+            Updatepay.Size = new Size(94, 29);
+            Updatepay.TabIndex = 12;
+            Updatepay.Text = "Update";
+            Updatepay.UseVisualStyleBackColor = true;
+            Updatepay.Click += Updatepay_Click;
+            // 
+            // Addpay
+            // 
+            Addpay.Location = new Point(66, 628);
+            Addpay.Name = "Addpay";
+            Addpay.Size = new Size(94, 29);
+            Addpay.TabIndex = 13;
+            Addpay.Text = "Add";
+            Addpay.UseVisualStyleBackColor = true;
+            Addpay.Click += Addpay_Click;
+            // 
+            // Deletepay
+            // 
+            Deletepay.Location = new Point(293, 628);
+            Deletepay.Name = "Deletepay";
+            Deletepay.Size = new Size(94, 29);
+            Deletepay.TabIndex = 14;
+            Deletepay.Text = "Delete";
+            Deletepay.UseVisualStyleBackColor = true;
+            Deletepay.Click += Deletepay_Click;
             // 
             // PatientRecords
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
+            Controls.Add(Deletepay);
+            Controls.Add(Addpay);
+            Controls.Add(Updatepay);
+            Controls.Add(dataGridView2);
+            Controls.Add(dataGridView1);
             Controls.Add(panel1);
             Controls.Add(Search);
             Controls.Add(Update);
             Controls.Add(SearchBar);
-            Controls.Add(Add);
             Controls.Add(Delete);
-            Controls.Add(dataGridView1);
             Name = "PatientRecords";
-            Size = new Size(1342, 674);
+            Size = new Size(1593, 767);
             Load += PatientRecords_Load;
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridView2).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
-
-        private DataGridView dataGridView1;
         private Button Delete;
-        private Button Add;
         private TextBox SearchBar;
         private Button Update;
         private Button Search;
-        private DataGridViewTextBoxColumn Fullnamepatient;
-        private DataGridViewTextBoxColumn Agepatient;
-        private DataGridViewTextBoxColumn Birthdatepatient;
-        private DataGridViewTextBoxColumn Genderpatient;
-        private DataGridViewTextBoxColumn Civilstatuspatient;
-        private DataGridViewTextBoxColumn Addresspatient;
-        private DataGridViewTextBoxColumn Contactpatient;
-        private DataGridViewTextBoxColumn Dateandtimepatient;
-        private DataGridViewTextBoxColumn Reasonpatient;
-        private DataGridViewTextBoxColumn Totalbalancepatient;
         private Label label1;
         private Label Totalpatient;
         private Panel panel1;
+        private DataGridView dataGridView1;
+        private DataGridView dataGridView2;
+        private Button Updatepay;
+        private Button Addpay;
+        private Button Deletepay;
+        private DataGridViewTextBoxColumn IDpay;
+        private DataGridViewTextBoxColumn Fullnamepay;
+        private DataGridViewTextBoxColumn Status;
+        private DataGridViewTextBoxColumn Totalbalance;
+        private DataGridViewTextBoxColumn IDpatient;
+        private DataGridViewTextBoxColumn Fullnamepatient;
+        private DataGridViewTextBoxColumn Agepatient;
+        private DataGridViewTextBoxColumn Bithdatepatient;
+        private DataGridViewTextBoxColumn Genderpatient;
+        private DataGridViewTextBoxColumn Civilstatuspatient;
+        private DataGridViewTextBoxColumn Addresspatient;
+        private DataGridViewTextBoxColumn Contactnumberpatient;
+        private DataGridViewTextBoxColumn Reasonpatient;
     }
 }

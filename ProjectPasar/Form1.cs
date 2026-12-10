@@ -63,10 +63,10 @@ namespace ProjectPasar
         }
 
 
+        
+        string FileName = "CareTrust1.json";
+
         List<PatientProperties> list = new List<PatientProperties>();
-
-        string FileName = "CareTrust.json";
-
 
         public List<PatientProperties> LoadPatient()
         {
@@ -199,13 +199,15 @@ namespace ProjectPasar
             patient.Address = address.Text;
             patient.Reason = reason.Text;
 
-            if (int.TryParse(contactnumber.Text, out int contact))
+            if (string.IsNullOrEmpty(contactnumber.Text))
             {
-                patient.ContactNumber = contact;
+                MessageBox.Show("Must input number contact");
             }
             else
             {
-                MessageBox.Show("Must input number contact");
+                patient.ContactNumber = contactnumber.Text;
+
+
             }
 
             list.Add(patient);
