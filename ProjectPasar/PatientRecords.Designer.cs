@@ -44,9 +44,11 @@
             SearchBar = new TextBox();
             Update = new Button();
             Search = new Button();
-            TotalPatient = new TextBox();
             label1 = new Label();
+            Totalpatient = new Label();
+            panel1 = new Panel();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            panel1.SuspendLayout();
             SuspendLayout();
             // 
             // dataGridView1
@@ -58,7 +60,7 @@
             dataGridView1.RowHeadersWidth = 51;
             dataGridView1.Size = new Size(1302, 165);
             dataGridView1.TabIndex = 0;
-            dataGridView1.CellContentClick += dataGridView1_CellContentClick_3;
+          
             // 
             // Fullnamepatient
             // 
@@ -184,32 +186,43 @@
             Search.Text = "Search";
             Search.UseVisualStyleBackColor = true;
             // 
-            // TotalPatient
-            // 
-            TotalPatient.Enabled = false;
-            TotalPatient.Location = new Point(182, 389);
-            TotalPatient.Multiline = true;
-            TotalPatient.Name = "TotalPatient";
-            TotalPatient.PlaceholderText = "Total Patient";
-            TotalPatient.Size = new Size(221, 34);
-            TotalPatient.TabIndex = 6;
-            // 
             // label1
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 12F);
-            label1.Location = new Point(57, 385);
+            label1.Location = new Point(18, 52);
             label1.Name = "label1";
-            label1.Size = new Size(119, 28);
+            label1.Size = new Size(128, 28);
             label1.TabIndex = 7;
-            label1.Text = "Total Patient";
+            label1.Text = "Total Patient :";
+            label1.Click += label1_Click_1;
+            // 
+            // Totalpatient
+            // 
+            Totalpatient.AutoSize = true;
+            Totalpatient.Location = new Point(175, 60);
+            Totalpatient.Name = "Totalpatient";
+            Totalpatient.Size = new Size(45, 20);
+            Totalpatient.TabIndex = 8;
+            Totalpatient.Text = "None";
+            Totalpatient.Click += label2_Click;
+            // 
+            // panel1
+            // 
+            panel1.BackColor = Color.Transparent;
+            panel1.Controls.Add(Totalpatient);
+            panel1.Controls.Add(label1);
+            panel1.Location = new Point(34, 361);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(310, 177);
+            panel1.TabIndex = 9;
             // 
             // PatientRecords
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            Controls.Add(label1);
-            Controls.Add(TotalPatient);
+            BackColor = Color.White;
+            Controls.Add(panel1);
             Controls.Add(Search);
             Controls.Add(Update);
             Controls.Add(SearchBar);
@@ -220,6 +233,8 @@
             Size = new Size(1342, 674);
             Load += PatientRecords_Load;
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+            panel1.ResumeLayout(false);
+            panel1.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -242,7 +257,8 @@
         private DataGridViewTextBoxColumn Dateandtimepatient;
         private DataGridViewTextBoxColumn Reasonpatient;
         private DataGridViewTextBoxColumn Totalbalancepatient;
-        private TextBox TotalPatient;
         private Label label1;
+        private Label Totalpatient;
+        private Panel panel1;
     }
 }

@@ -33,11 +33,13 @@
             // 
             // patientRecords1
             // 
+            patientRecords1.BackColor = Color.White;
             patientRecords1.Dock = DockStyle.Fill;
             patientRecords1.Location = new Point(0, 0);
             patientRecords1.Name = "patientRecords1";
             patientRecords1.Size = new Size(1376, 589);
             patientRecords1.TabIndex = 0;
+            patientRecords1.Load += patientRecords1_Load;
             // 
             // Form3
             // 

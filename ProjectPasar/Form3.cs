@@ -16,5 +16,10 @@ namespace ProjectPasar
         {
             InitializeComponent();
         }
+
+        private void patientRecords1_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
