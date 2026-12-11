@@ -22,7 +22,7 @@ namespace ProjectPasar
 
         private void SignUpBtn_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
-            OnGoToSignUp?.Invoke(this, EventArgs.Empty);
+            //OnGoToSignUp?.Invoke(this, EventArgs.Empty);
 
            
            
@@ -38,22 +38,51 @@ namespace ProjectPasar
             return list;
         }
 
-        string FileName = "StaffAccount.json";
+        string FileName = "StaffAccount1.json";
         List<Staff> list = new List<Staff>();
+        internal Func<object, object, object> FormClosed;
+
         private void loginbtn_Click(object sender, EventArgs e)
         {
 
-            list = LoadStaff();
-            if (string.IsNullOrEmpty(UserNameLogin.Text) || string.IsNullOrEmpty(PasswordLogin.Text))
+
+            if (string.IsNullOrWhiteSpace(UserNameLogin.Text) ||
+    string.IsNullOrWhiteSpace(PasswordLogin.Text))
             {
-
-                MessageBox.Show("Must input ");
+                MessageBox.Show("Must input Username and Password!");
+                return;
             }
-           
-                string read = File.ReadAllText(FileName);
-            list = JsonSerializer.Deserialize<List<Staff>>(read);
-            bool Basa = true;
 
+            list = LoadStaff();
+
+            if (list == null)
+            {
+                MessageBox.Show("No existing account!");
+                return;
+            }
+
+            Staff found = list.Find(s =>
+                s.UserNameSignUp == UserNameLogin.Text &&
+                s.PasswordSignUp == PasswordLogin.Text);
+
+            if (found != null)
+            {
+                MessageBox.Show("Login Successful!");
+
+                // Open Form1
+                Form1 form1 = new Form1();
+                form1.Show();
+
+                // Hide Form3 (the form containing Login)
+                this.FindForm().Hide();
+            }
+            else
+            {
+                MessageBox.Show("No existing account!");
+            }
+
+            UserNameLogin.Clear();
+            PasswordLogin.Clear();
 
 
 
@@ -72,22 +101,7 @@ namespace ProjectPasar
 
             //         }
 
-            Staff found = list.Find(s => s.UserNameSignUp == UserNameLogin.Text && s.PasswordSignUp == PasswordLogin.Text);
 
-
-
-            if (found != null)
-            {
-                MessageBox.Show("Log in Sucess");
-                OnLoginSuccess?.Invoke(this, EventArgs.Empty);
-
-            }
-            else
-            {
-                MessageBox.Show("No existing account");
-            }
-            UserNameLogin.Clear();
-            PasswordLogin.Clear();
         }
 
         private void ExitLogin_Click(object sender, EventArgs e)

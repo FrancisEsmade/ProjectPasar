@@ -21,7 +21,7 @@ namespace ProjectPasar
 
         
         }
-      public  string FileName = "StaffAccount.json";
+      public  string FileName = "StaffAccount1.json";
         List<Staff> list = new List<Staff>();
         
         public List<Staff> LoadStaff()
@@ -37,7 +37,22 @@ namespace ProjectPasar
         {
 
         }
-        
+        private void GoToLogin()
+        {
+            Login login = new Login();
+
+            login.FormClosed += (s, args) => this.Close();
+
+            login.Show();
+
+            this.Hide();
+        }
+
+        private object Close()
+        {
+            throw new NotImplementedException();
+        }
+
         private void CreateAccountBtn_Click(object sender, EventArgs e)
         {
             Staff staff = new Staff();
@@ -82,7 +97,11 @@ namespace ProjectPasar
             {
                 string Json = JsonSerializer.Serialize(list, new JsonSerializerOptions { WriteIndented = true });
                 File.WriteAllText(FileName,Json);
-                OnGoToLogin?.Invoke(this, EventArgs.Empty);
+
+                MessageBox.Show("Account Created Successfully!");
+
+                
+                GoToLogin();
 
             }
 
@@ -92,7 +111,9 @@ namespace ProjectPasar
 
         private void gotologin_Click(object sender, EventArgs e)
         {
-            OnGoToLogin?.Invoke(this, EventArgs.Empty);
+            //OnGoToLogin?.Invoke(this, EventArgs.Empty);
+
+
         }
 
         private void ExitSignup_Click(object sender, EventArgs e)

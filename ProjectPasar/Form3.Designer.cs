@@ -28,32 +28,81 @@
         /// </summary>
         private void InitializeComponent()
         {
-            patientRecords1 = new PatientRecords();
+            LoginBTN = new Button();
+            SignupBTN = new Button();
+            panel1 = new Panel();
+            signUp1 = new SignUp();
+            login1 = new Login();
+            panel1.SuspendLayout();
             SuspendLayout();
             // 
-            // patientRecords1
+            // LoginBTN
             // 
-            patientRecords1.BackColor = Color.White;
-            patientRecords1.Dock = DockStyle.Fill;
-            patientRecords1.Location = new Point(0, 0);
-            patientRecords1.Name = "patientRecords1";
-            patientRecords1.Size = new Size(1376, 589);
-            patientRecords1.TabIndex = 0;
-            patientRecords1.Load += patientRecords1_Load;
+            LoginBTN.Location = new Point(3, 2);
+            LoginBTN.Name = "LoginBTN";
+            LoginBTN.Size = new Size(191, 88);
+            LoginBTN.TabIndex = 0;
+            LoginBTN.Text = "Log in staff";
+            LoginBTN.UseVisualStyleBackColor = true;
+            LoginBTN.Click += LoginBTN_Click;
+            // 
+            // SignupBTN
+            // 
+            SignupBTN.Location = new Point(200, 2);
+            SignupBTN.Name = "SignupBTN";
+            SignupBTN.Size = new Size(191, 88);
+            SignupBTN.TabIndex = 1;
+            SignupBTN.Text = "Sign up staff";
+            SignupBTN.UseVisualStyleBackColor = true;
+            SignupBTN.Click += SignupBTN_Click;
+            // 
+            // panel1
+            // 
+            panel1.BackColor = Color.Gray;
+            panel1.Controls.Add(signUp1);
+            panel1.Controls.Add(login1);
+            panel1.Location = new Point(3, 96);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(388, 651);
+            panel1.TabIndex = 2;
+            // 
+            // signUp1
+            // 
+            signUp1.BackColor = Color.White;
+            signUp1.Location = new Point(0, 0);
+            signUp1.Name = "signUp1";
+            signUp1.Size = new Size(388, 648);
+            signUp1.TabIndex = 1;
+            // 
+            // login1
+            // 
+            login1.BackColor = Color.White;
+            login1.Location = new Point(0, 0);
+            login1.Name = "login1";
+            login1.Size = new Size(388, 651);
+            login1.TabIndex = 0;
             // 
             // Form3
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1376, 589);
-            Controls.Add(patientRecords1);
+            BackColor = Color.White;
+            ClientSize = new Size(390, 746);
+            Controls.Add(panel1);
+            Controls.Add(SignupBTN);
+            Controls.Add(LoginBTN);
             Name = "Form3";
             Text = "Form3";
+            panel1.ResumeLayout(false);
             ResumeLayout(false);
         }
 
         #endregion
 
-        private PatientRecords patientRecords1;
+        private Button LoginBTN;
+        private Button SignupBTN;
+        private Panel panel1;
+        private SignUp signUp1;
+        private Login login1;
     }
 }

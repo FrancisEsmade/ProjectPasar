@@ -17,8 +17,28 @@ namespace ProjectPasar
             InitializeComponent();
         }
 
-        private void patientRecords1_Load(object sender, EventArgs e)
+        public void AddUserControl(UserControl userControl)
         {
+
+            userControl.Dock = DockStyle.None;
+            panel1.Controls.Clear();
+            panel1.Controls.Add(userControl);
+            userControl.BringToFront();
+
+        }
+
+        private void LoginBTN_Click(object sender, EventArgs e)
+        {
+            Login login = new Login();
+            AddUserControl(login);
+
+
+        }
+
+        private void SignupBTN_Click(object sender, EventArgs e)
+        {
+            SignUp sign = new SignUp();
+            AddUserControl(sign);
 
         }
     }

@@ -28,12 +28,18 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             Exit = new Button();
             fullname = new TextBox();
             age = new TextBox();
             contactnumber = new TextBox();
             dateofbirth = new TextBox();
             panel1 = new Panel();
+            pictureBox4 = new PictureBox();
+            pictureBox3 = new PictureBox();
+            pictureBox2 = new PictureBox();
+            pictureBox1 = new PictureBox();
+            PatientBilling = new Button();
             MakeAccount = new Button();
             PatientRecords = new Button();
             PatientRegistration = new Button();
@@ -45,11 +51,11 @@
             Register = new Button();
             PatientID = new TextBox();
             address = new TextBox();
-            panelAuth = new Panel();
-            signUp1 = new SignUp();
-            login1 = new Login();
             panel1.SuspendLayout();
-            panelAuth.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // Exit
@@ -97,7 +103,12 @@
             // 
             // panel1
             // 
-            panel1.BackColor = SystemColors.AppWorkspace;
+            panel1.BackColor = Color.White;
+            panel1.Controls.Add(pictureBox4);
+            panel1.Controls.Add(pictureBox3);
+            panel1.Controls.Add(pictureBox2);
+            panel1.Controls.Add(pictureBox1);
+            panel1.Controls.Add(PatientBilling);
             panel1.Controls.Add(MakeAccount);
             panel1.Controls.Add(PatientRecords);
             panel1.Controls.Add(PatientRegistration);
@@ -107,11 +118,64 @@
             panel1.TabIndex = 6;
             panel1.Paint += panel1_Paint;
             // 
+            // pictureBox4
+            // 
+            pictureBox4.BorderStyle = BorderStyle.FixedSingle;
+            pictureBox4.Image = (Image)resources.GetObject("pictureBox4.Image");
+            pictureBox4.Location = new Point(3, 370);
+            pictureBox4.Name = "pictureBox4";
+            pictureBox4.Size = new Size(66, 67);
+            pictureBox4.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox4.TabIndex = 17;
+            pictureBox4.TabStop = false;
+            // 
+            // pictureBox3
+            // 
+            pictureBox3.BorderStyle = BorderStyle.FixedSingle;
+            pictureBox3.Image = (Image)resources.GetObject("pictureBox3.Image");
+            pictureBox3.Location = new Point(3, 286);
+            pictureBox3.Name = "pictureBox3";
+            pictureBox3.Size = new Size(66, 65);
+            pictureBox3.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox3.TabIndex = 17;
+            pictureBox3.TabStop = false;
+            // 
+            // pictureBox2
+            // 
+            pictureBox2.BorderStyle = BorderStyle.FixedSingle;
+            pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
+            pictureBox2.Location = new Point(3, 210);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(66, 62);
+            pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox2.TabIndex = 17;
+            pictureBox2.TabStop = false;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(12, 12);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(222, 172);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 12;
+            pictureBox1.TabStop = false;
+            // 
+            // PatientBilling
+            // 
+            PatientBilling.Location = new Point(35, 480);
+            PatientBilling.Name = "PatientBilling";
+            PatientBilling.Size = new Size(184, 29);
+            PatientBilling.TabIndex = 11;
+            PatientBilling.Text = "Patient Billing";
+            PatientBilling.UseVisualStyleBackColor = true;
+            PatientBilling.Click += PatientBilling_Click;
+            // 
             // MakeAccount
             // 
-            MakeAccount.Location = new Point(39, 358);
+            MakeAccount.Location = new Point(67, 370);
             MakeAccount.Name = "MakeAccount";
-            MakeAccount.Size = new Size(184, 29);
+            MakeAccount.Size = new Size(185, 67);
             MakeAccount.TabIndex = 10;
             MakeAccount.Text = "Make Account";
             MakeAccount.UseVisualStyleBackColor = true;
@@ -119,9 +183,9 @@
             // 
             // PatientRecords
             // 
-            PatientRecords.Location = new Point(39, 285);
+            PatientRecords.Location = new Point(67, 286);
             PatientRecords.Name = "PatientRecords";
-            PatientRecords.Size = new Size(184, 29);
+            PatientRecords.Size = new Size(185, 65);
             PatientRecords.TabIndex = 9;
             PatientRecords.Text = "Patient Records";
             PatientRecords.UseVisualStyleBackColor = true;
@@ -129,12 +193,17 @@
             // 
             // PatientRegistration
             // 
-            PatientRegistration.Location = new Point(39, 223);
+            PatientRegistration.BackgroundImageLayout = ImageLayout.Zoom;
+            PatientRegistration.Image = (Image)resources.GetObject("PatientRegistration.Image");
+            PatientRegistration.ImageAlign = ContentAlignment.MiddleLeft;
+            PatientRegistration.Location = new Point(67, 210);
+            PatientRegistration.MinimumSize = new Size(1, 1);
             PatientRegistration.Name = "PatientRegistration";
-            PatientRegistration.Size = new Size(184, 29);
+            PatientRegistration.Size = new Size(185, 62);
             PatientRegistration.TabIndex = 8;
             PatientRegistration.Text = "Patient Registration";
             PatientRegistration.UseVisualStyleBackColor = true;
+            PatientRegistration.Click += PatientRegistration_Click;
             // 
             // female
             // 
@@ -172,7 +241,7 @@
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 14F);
-            label1.Location = new Point(297, 30);
+            label1.Location = new Point(253, 0);
             label1.Name = "label1";
             label1.Size = new Size(220, 32);
             label1.TabIndex = 10;
@@ -215,38 +284,12 @@
             address.TabIndex = 15;
             address.TextChanged += address_TextChanged;
             // 
-            // panelAuth
-            // 
-            panelAuth.Controls.Add(signUp1);
-            panelAuth.Controls.Add(login1);
-            panelAuth.Dock = DockStyle.Fill;
-            panelAuth.Location = new Point(0, 0);
-            panelAuth.Name = "panelAuth";
-            panelAuth.Size = new Size(1349, 674);
-            panelAuth.TabIndex = 16;
-            // 
-            // signUp1
-            // 
-            signUp1.BackColor = Color.White;
-            signUp1.Location = new Point(636, 30);
-            signUp1.Name = "signUp1";
-            signUp1.Size = new Size(388, 569);
-            signUp1.TabIndex = 1;
-            // 
-            // login1
-            // 
-            login1.BackColor = Color.White;
-            login1.Location = new Point(168, 30);
-            login1.Name = "login1";
-            login1.Size = new Size(417, 569);
-            login1.TabIndex = 0;
-            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
+            AutoSizeMode = AutoSizeMode.GrowAndShrink;
             ClientSize = new Size(1349, 674);
-            Controls.Add(panelAuth);
             Controls.Add(address);
             Controls.Add(PatientID);
             Controls.Add(Register);
@@ -267,7 +310,10 @@
             Text = "Form1";
             Load += Form1_Load;
             panel1.ResumeLayout(false);
-            panelAuth.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -282,7 +328,6 @@
         private Panel panel1;
         private Button MakeAccount;
         private Button PatientRecords;
-        private Button PatientRegistration;
         private RadioButton female;
         private RadioButton male;
         private ComboBox civilstatus;
@@ -291,8 +336,11 @@
         private Button Register;
         private TextBox PatientID;
         private TextBox address;
-        private Panel panelAuth;
-        private SignUp signUp1;
-        private Login login1;
+        private Button PatientBilling;
+        private PictureBox pictureBox1;
+        private Button PatientRegistration;
+        private PictureBox pictureBox2;
+        private PictureBox pictureBox3;
+        private PictureBox pictureBox4;
     }
 }

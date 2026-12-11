@@ -11,61 +11,60 @@ namespace ProjectPasar
         public Form1()
         {
             InitializeComponent();
-
-            this.WindowState = FormWindowState.Maximized;
-
-           
-
-
-
-            panelAuth.Visible = true;
-            panelAuth.BringToFront();
-            login1.Visible = true;
-            signUp1.Visible = false;
-
-            CenterControl(login1);
-            CenterControl(signUp1);
-
-            panelAuth.Resize += (s, e) =>
-             {
-                 CenterControl(login1);
-                 CenterControl(signUp1);
-             };
-
-            login1.OnGoToSignUp += (s, e) =>
-        {
-            login1.Visible = false;
-            signUp1.Visible = true;
-            CenterControl(signUp1);
-        };
-
-            login1.OnLoginSuccess += (s, e) =>
-             {
-                 panelAuth.Visible = false;
-             };
-
-            signUp1.OnGoToLogin += (s, e) =>
-                {
-                    signUp1.Visible = false;
-                    login1.Visible = true;
-                    CenterControl(login1);
-                };
-
-            signUp1.OnSignUpSuccess += (s, e) =>
-                   {
-                       panelAuth.Visible = false;
-                   };
-
         }
+            //this.WindowState = FormWindowState.Maximized;
+
+
+
+
+
+         //   panelAuth.Visible = true;
+         //   panelAuth.BringToFront();
+       //     login1.Visible = true;
+        //    signUp1.Visible = false;
+
+     //       CenterControl(login1);
+      //      CenterControl(signUp1);
+
+    //        panelAuth.Resize += (s, e) =>
+       //      {
+    //             CenterControl(login1);
+       //          CenterControl(signUp1);
+    //         };
+
+  //          login1.OnGoToSignUp += (s, e) =>
+   //     {
+     //       login1.Visible = false;
+    //        signUp1.Visible = true;
+    //        CenterControl(signUp1);
+     //   };
+
+     //       login1.OnLoginSuccess += (s, e) =>
+     //        {
+   //              panelAuth.Visible = false;
+        //     };
+
+          //  signUp1.OnGoToLogin += (s, e) =>
+           //     {
+            //        signUp1.Visible = false;
+             //       login1.Visible = true;
+            //        CenterControl(login1);
+            //    };
+
+         //   signUp1.OnSignUpSuccess += (s, e) =>
+                   //{
+         //              panelAuth.Visible = false;
+             //     };
+
+        
         private void Exit_Click(object sender, EventArgs e)
         {
             this.Close();
         }
 
 
-        
-        string FileName = "CareTrust1.json";
 
+        private string FileName = Path.GetFullPath(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, @"..\..\..\CareTrust1.json"));
         List<PatientProperties> list = new List<PatientProperties>();
 
         public List<PatientProperties> LoadPatient()
@@ -83,16 +82,16 @@ namespace ProjectPasar
 
         private void MakeAccount_Click(object sender, EventArgs e)
         {
-            panelAuth.Visible = true;
-            panelAuth.BringToFront();
-            login1.Visible = false;
-            signUp1.Visible = true;
-            CenterControl(signUp1);
+            //panelAuth.Visible = true;
+           /// panelAuth.BringToFront();
+           // login1.Visible = false;
+            //signUp1.Visible = true;
+          //  CenterControl(signUp1);
         }
         private void CenterControl(Control ctrl)
         {
-            ctrl.Left = (panelAuth.Width - ctrl.Width) / 2;
-            ctrl.Top = (panelAuth.Height - ctrl.Height) / 2;
+          //  ctrl.Left = (panelAuth.Width - ctrl.Width) / 2;
+            //ctrl.Top = (panelAuth.Height - ctrl.Height) / 2;
         }
 
         private void panelAuth_Paint(object sender, PaintEventArgs e)
@@ -109,11 +108,11 @@ namespace ProjectPasar
         {
             PatientRecords.Show();
 
-            Form3 form3 = new Form3();
+            Form2 form2 = new Form2();
 
-            form3.ShowDialog();
-           this.Close();
-            
+            form2.ShowDialog();
+            this.Close();
+
 
 
 
@@ -175,7 +174,7 @@ namespace ProjectPasar
             {
                 MessageBox.Show("Must Input Age number!!!");
             }
-    
+
 
             patient.BirthDate = dateofbirth.Text;
 
@@ -234,6 +233,28 @@ namespace ProjectPasar
         }
 
         private void address_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void PatientBilling_Click(object sender, EventArgs e)
+        {
+            Records records = new Records();
+            records.Show();
+            this.Hide();
+        }
+
+        private void login1_Load_1(object sender, EventArgs e)
+        {
+
+        }
+
+        private void signUp1_Load_1(object sender, EventArgs e)
+        {
+
+        }
+
+        private void PatientRegistration_Click(object sender, EventArgs e)
         {
 
         }

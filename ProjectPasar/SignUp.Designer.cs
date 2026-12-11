@@ -28,16 +28,18 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(SignUp));
             NameSignup = new TextBox();
             AgeSignup = new TextBox();
             UserNameSignup = new TextBox();
             PasswordSignup = new TextBox();
             MaleSignup = new RadioButton();
             FemaleSignup = new RadioButton();
-            label1 = new Label();
             CreateAccountBtn = new Button();
             gotologin = new Button();
             ExitSignup = new Button();
+            pictureBox1 = new PictureBox();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // NameSignup
@@ -94,16 +96,6 @@
             FemaleSignup.Text = "Female";
             FemaleSignup.UseVisualStyleBackColor = true;
             // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.Font = new Font("Segoe UI", 14F);
-            label1.Location = new Point(135, 80);
-            label1.Name = "label1";
-            label1.Size = new Size(98, 32);
-            label1.TabIndex = 6;
-            label1.Text = "Sign Up";
-            // 
             // CreateAccountBtn
             // 
             CreateAccountBtn.Location = new Point(114, 422);
@@ -126,23 +118,33 @@
             // 
             // ExitSignup
             // 
-            ExitSignup.Location = new Point(270, 32);
+            ExitSignup.Location = new Point(286, 13);
             ExitSignup.Name = "ExitSignup";
-            ExitSignup.Size = new Size(94, 29);
+            ExitSignup.Size = new Size(94, 41);
             ExitSignup.TabIndex = 9;
             ExitSignup.Text = "Exit";
             ExitSignup.UseVisualStyleBackColor = true;
             ExitSignup.Click += ExitSignup_Click;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(114, 3);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(166, 184);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 10;
+            pictureBox1.TabStop = false;
             // 
             // SignUp
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
+            Controls.Add(pictureBox1);
             Controls.Add(ExitSignup);
             Controls.Add(gotologin);
             Controls.Add(CreateAccountBtn);
-            Controls.Add(label1);
             Controls.Add(FemaleSignup);
             Controls.Add(MaleSignup);
             Controls.Add(PasswordSignup);
@@ -152,6 +154,7 @@
             Name = "SignUp";
             Size = new Size(399, 665);
             Load += SignUp_Load;
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -164,9 +167,9 @@
         private TextBox PasswordSignup;
         private RadioButton MaleSignup;
         private RadioButton FemaleSignup;
-        private Label label1;
         private Button CreateAccountBtn;
         private Button gotologin;
         private Button ExitSignup;
+        private PictureBox pictureBox1;
     }
 }

@@ -28,19 +28,21 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Login));
             UserNameLogin = new TextBox();
             PasswordLogin = new TextBox();
             SignUpBtn = new LinkLabel();
-            label1 = new Label();
             loginbtn = new Button();
             ExitLogin = new Button();
+            pictureBox1 = new PictureBox();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // UserNameLogin
             // 
             UserNameLogin.BorderStyle = BorderStyle.FixedSingle;
             UserNameLogin.Font = new Font("Segoe UI", 12F);
-            UserNameLogin.Location = new Point(92, 215);
+            UserNameLogin.Location = new Point(92, 224);
             UserNameLogin.Name = "UserNameLogin";
             UserNameLogin.PlaceholderText = "User Name";
             UserNameLogin.Size = new Size(215, 34);
@@ -50,7 +52,7 @@
             // 
             PasswordLogin.BorderStyle = BorderStyle.FixedSingle;
             PasswordLogin.Font = new Font("Segoe UI", 12F);
-            PasswordLogin.Location = new Point(92, 264);
+            PasswordLogin.Location = new Point(92, 290);
             PasswordLogin.Name = "PasswordLogin";
             PasswordLogin.PlaceholderText = "Password";
             PasswordLogin.Size = new Size(215, 34);
@@ -67,16 +69,6 @@
             SignUpBtn.Text = "Sign Up";
             SignUpBtn.LinkClicked += SignUpBtn_LinkClicked;
             // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.Font = new Font("Segoe UI", 14F);
-            label1.Location = new Point(163, 125);
-            label1.Name = "label1";
-            label1.Size = new Size(80, 32);
-            label1.TabIndex = 10;
-            label1.Text = "Log In";
-            // 
             // loginbtn
             // 
             loginbtn.Location = new Point(149, 356);
@@ -89,27 +81,38 @@
             // 
             // ExitLogin
             // 
-            ExitLogin.Location = new Point(281, 14);
+            ExitLogin.Location = new Point(291, 3);
             ExitLogin.Name = "ExitLogin";
-            ExitLogin.Size = new Size(105, 37);
+            ExitLogin.Size = new Size(105, 42);
             ExitLogin.TabIndex = 12;
             ExitLogin.Text = "Exit";
             ExitLogin.UseVisualStyleBackColor = true;
             ExitLogin.Click += ExitLogin_Click;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(112, 3);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(173, 215);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 13;
+            pictureBox1.TabStop = false;
             // 
             // Login
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
+            Controls.Add(pictureBox1);
             Controls.Add(ExitLogin);
             Controls.Add(loginbtn);
-            Controls.Add(label1);
             Controls.Add(SignUpBtn);
             Controls.Add(PasswordLogin);
             Controls.Add(UserNameLogin);
             Name = "Login";
             Size = new Size(399, 665);
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -118,8 +121,8 @@
         private TextBox UserNameLogin;
         private TextBox PasswordLogin;
         private LinkLabel SignUpBtn;
-        private Label label1;
         private Button loginbtn;
         private Button ExitLogin;
+        private PictureBox pictureBox1;
     }
 }
