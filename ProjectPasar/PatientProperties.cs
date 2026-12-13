@@ -24,8 +24,13 @@ namespace ProjectPasar
 
         public DateTime Oras { get; set; } = DateAndTime.Now;
 
-        public string? Status { get; set; } = " ";
-        public decimal TotalBalance { get; set; } = 0;
+        public string? ADmission { get; set; } = "Admitted";
+
+        public string? Status { get; set; }
+        public string? Room {  get; set; }
+      
+
+        public DateTime  HistoryTime{get;set;} = DateAndTime.Now;
 
 
 

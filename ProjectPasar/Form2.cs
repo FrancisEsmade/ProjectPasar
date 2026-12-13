@@ -8,13 +8,17 @@ using System.Text;
 using System.Text.Json;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static System.Windows.Forms.Design.AxImporter;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace ProjectPasar
 {
     public partial class Form2 : Form
     {
-        private string FileName = Path.GetFullPath(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, @"..\..\..\CareTrust1.json"));
-        private List<PatientProperties>? list = new List<PatientProperties>();
+
+        //  public string FileName = Path.GetFullPath(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, @"..\..\..\Caretrust.json"));
+        public string FileName = "CareTrust.json";
+        public List<PatientProperties>? list = new List<PatientProperties>();
         public Form2()
         {
             InitializeComponent();
@@ -47,6 +51,7 @@ namespace ProjectPasar
             dataGridView1.DataSource = null;
             dataGridView1.Rows.Clear();
 
+
             foreach (var p in list)
             {
                 dataGridView1.Rows.Add(
@@ -61,6 +66,9 @@ namespace ProjectPasar
                     p.Reason,
                     p.Oras
                 );
+
+
+
             }
 
 
@@ -144,7 +152,7 @@ namespace ProjectPasar
 
             LoadPatients();
 
-            MessageBox.Show("ALL patient records successfully updated!");
+            MessageBox.Show(" patient records successfully updated!");
         }
 
         private void Delete_Click(object sender, EventArgs e)
@@ -214,13 +222,6 @@ namespace ProjectPasar
 
 
 
-        private void PatientRecordsrecords_Click(object sender, EventArgs e)
-        {
-            Form1 form1 = new Form1();
-            form1.Show();
-            this.Close();
-
-        }
 
         private void Search_Click(object sender, EventArgs e)
         {
@@ -271,8 +272,51 @@ namespace ProjectPasar
         {
             Form1 form1 = new Form1();
             form1.Show();
-            this.Hide();
-          
+            this.Close();
+
+
+        }
+
+        private void Makeaccount_Click(object sender, EventArgs e)
+        {
+            Form3 form3 = new Form3();
+            form3.Show();
+            this.Close();
+
+        }
+
+        private void PatientRecordsrecords_Click(object sender, EventArgs e)
+        {
+
+
+        }
+
+        private void PatientHistory2_Click(object sender, EventArgs e)
+        {
+            Form4 form4 = new Form4();
+            form4.Show();
+            this.Close();
+        }
+
+        private void AddStatus_Click(object sender, EventArgs e)
+        {
+
+
+
+        }
+        public void Print()
+        {
+            string read = File.ReadAllText(FileName);
+            list = JsonSerializer.Deserialize<List<PatientProperties>>(read);
+
+            foreach (var patient in list)
+            {
+
+            }
+        }
+        private void add_Click(object sender, EventArgs e)
+        {
+            
         }
     }
 

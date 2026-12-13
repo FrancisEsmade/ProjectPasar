@@ -12,51 +12,8 @@ namespace ProjectPasar
         {
             InitializeComponent();
         }
-            //this.WindowState = FormWindowState.Maximized;
+      
 
-
-
-
-
-         //   panelAuth.Visible = true;
-         //   panelAuth.BringToFront();
-       //     login1.Visible = true;
-        //    signUp1.Visible = false;
-
-     //       CenterControl(login1);
-      //      CenterControl(signUp1);
-
-    //        panelAuth.Resize += (s, e) =>
-       //      {
-    //             CenterControl(login1);
-       //          CenterControl(signUp1);
-    //         };
-
-  //          login1.OnGoToSignUp += (s, e) =>
-   //     {
-     //       login1.Visible = false;
-    //        signUp1.Visible = true;
-    //        CenterControl(signUp1);
-     //   };
-
-     //       login1.OnLoginSuccess += (s, e) =>
-     //        {
-   //              panelAuth.Visible = false;
-        //     };
-
-          //  signUp1.OnGoToLogin += (s, e) =>
-           //     {
-            //        signUp1.Visible = false;
-             //       login1.Visible = true;
-            //        CenterControl(login1);
-            //    };
-
-         //   signUp1.OnSignUpSuccess += (s, e) =>
-                   //{
-         //              panelAuth.Visible = false;
-             //     };
-
-        
         private void Exit_Click(object sender, EventArgs e)
         {
             this.Close();
@@ -64,8 +21,9 @@ namespace ProjectPasar
 
 
 
-        private string FileName = Path.GetFullPath(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, @"..\..\..\CareTrust1.json"));
-        List<PatientProperties> list = new List<PatientProperties>();
+        //   public string FileName = Path.GetFullPath(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, @"..\..\..\Caretrust.json"));
+        public string FileName = "CareTrust.json";
+        public    List<PatientProperties> list = new List<PatientProperties>();
 
         public List<PatientProperties> LoadPatient()
         {
@@ -83,14 +41,19 @@ namespace ProjectPasar
         private void MakeAccount_Click(object sender, EventArgs e)
         {
             //panelAuth.Visible = true;
-           /// panelAuth.BringToFront();
-           // login1.Visible = false;
+            /// panelAuth.BringToFront();
+            // login1.Visible = false;
             //signUp1.Visible = true;
-          //  CenterControl(signUp1);
+            //  CenterControl(signUp1);
+
+
+            Form3 form3 = new Form3();
+            form3.Show();
+            this.Close();
         }
         private void CenterControl(Control ctrl)
         {
-          //  ctrl.Left = (panelAuth.Width - ctrl.Width) / 2;
+            //  ctrl.Left = (panelAuth.Width - ctrl.Width) / 2;
             //ctrl.Top = (panelAuth.Height - ctrl.Height) / 2;
         }
 
@@ -112,7 +75,6 @@ namespace ProjectPasar
 
             form2.ShowDialog();
             this.Close();
-
 
 
 
@@ -257,6 +219,13 @@ namespace ProjectPasar
         private void PatientRegistration_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void PatientHistory1_Click(object sender, EventArgs e)
+        {
+            Form4 form4 = new Form4();
+            form4.Show();
+            this.Close();
         }
     }
 }

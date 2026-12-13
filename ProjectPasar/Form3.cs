@@ -21,8 +21,8 @@ namespace ProjectPasar
         {
 
             userControl.Dock = DockStyle.None;
-            panel1.Controls.Clear();
-            panel1.Controls.Add(userControl);
+            panel3.Controls.Clear();
+            panel3.Controls.Add(userControl);
             userControl.BringToFront();
 
         }
@@ -31,6 +31,10 @@ namespace ProjectPasar
         {
             Login login = new Login();
             AddUserControl(login);
+            
+            LoginBTN.Enabled = false;
+
+            SignupBTN.Enabled = true;
 
 
         }
@@ -39,6 +43,9 @@ namespace ProjectPasar
         {
             SignUp sign = new SignUp();
             AddUserControl(sign);
+            SignupBTN.Enabled = false;
+            LoginBTN.Enabled = true;
+
 
         }
     }

@@ -35,11 +35,12 @@
             contactnumber = new TextBox();
             dateofbirth = new TextBox();
             panel1 = new Panel();
+            pictureBox5 = new PictureBox();
+            PatientHistory1 = new Button();
             pictureBox4 = new PictureBox();
             pictureBox3 = new PictureBox();
             pictureBox2 = new PictureBox();
             pictureBox1 = new PictureBox();
-            PatientBilling = new Button();
             MakeAccount = new Button();
             PatientRecords = new Button();
             PatientRegistration = new Button();
@@ -52,6 +53,7 @@
             PatientID = new TextBox();
             address = new TextBox();
             panel1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
@@ -60,7 +62,7 @@
             // 
             // Exit
             // 
-            Exit.Location = new Point(1132, 30);
+            Exit.Location = new Point(1243, 12);
             Exit.Name = "Exit";
             Exit.Size = new Size(94, 29);
             Exit.TabIndex = 0;
@@ -70,15 +72,15 @@
             // 
             // fullname
             // 
-            fullname.Location = new Point(636, 137);
+            fullname.Location = new Point(297, 189);
             fullname.Name = "fullname";
             fullname.PlaceholderText = "Full Name";
-            fullname.Size = new Size(322, 27);
+            fullname.Size = new Size(454, 27);
             fullname.TabIndex = 1;
             // 
             // age
             // 
-            age.Location = new Point(297, 185);
+            age.Location = new Point(297, 245);
             age.Name = "age";
             age.PlaceholderText = "Age";
             age.Size = new Size(78, 27);
@@ -86,7 +88,7 @@
             // 
             // contactnumber
             // 
-            contactnumber.Location = new Point(726, 189);
+            contactnumber.Location = new Point(488, 287);
             contactnumber.MaxLength = 11;
             contactnumber.Name = "contactnumber";
             contactnumber.PlaceholderText = "Contact Number";
@@ -95,20 +97,21 @@
             // 
             // dateofbirth
             // 
-            dateofbirth.Location = new Point(980, 137);
+            dateofbirth.Location = new Point(297, 342);
             dateofbirth.Name = "dateofbirth";
             dateofbirth.PlaceholderText = "Date of Birth";
-            dateofbirth.Size = new Size(330, 27);
+            dateofbirth.Size = new Size(454, 27);
             dateofbirth.TabIndex = 5;
             // 
             // panel1
             // 
             panel1.BackColor = Color.White;
+            panel1.Controls.Add(pictureBox5);
+            panel1.Controls.Add(PatientHistory1);
             panel1.Controls.Add(pictureBox4);
             panel1.Controls.Add(pictureBox3);
             panel1.Controls.Add(pictureBox2);
             panel1.Controls.Add(pictureBox1);
-            panel1.Controls.Add(PatientBilling);
             panel1.Controls.Add(MakeAccount);
             panel1.Controls.Add(PatientRecords);
             panel1.Controls.Add(PatientRegistration);
@@ -117,6 +120,26 @@
             panel1.Size = new Size(252, 674);
             panel1.TabIndex = 6;
             panel1.Paint += panel1_Paint;
+            // 
+            // pictureBox5
+            // 
+            pictureBox5.Image = (Image)resources.GetObject("pictureBox5.Image");
+            pictureBox5.Location = new Point(3, 460);
+            pictureBox5.Name = "pictureBox5";
+            pictureBox5.Size = new Size(66, 67);
+            pictureBox5.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox5.TabIndex = 19;
+            pictureBox5.TabStop = false;
+            // 
+            // PatientHistory1
+            // 
+            PatientHistory1.Location = new Point(67, 460);
+            PatientHistory1.Name = "PatientHistory1";
+            PatientHistory1.Size = new Size(182, 67);
+            PatientHistory1.TabIndex = 18;
+            PatientHistory1.Text = "Patient History";
+            PatientHistory1.UseVisualStyleBackColor = true;
+            PatientHistory1.Click += PatientHistory1_Click;
             // 
             // pictureBox4
             // 
@@ -154,22 +177,12 @@
             // pictureBox1
             // 
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(12, 12);
+            pictureBox1.Location = new Point(0, 0);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(222, 172);
+            pictureBox1.Size = new Size(252, 164);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox1.TabIndex = 12;
             pictureBox1.TabStop = false;
-            // 
-            // PatientBilling
-            // 
-            PatientBilling.Location = new Point(35, 480);
-            PatientBilling.Name = "PatientBilling";
-            PatientBilling.Size = new Size(184, 29);
-            PatientBilling.TabIndex = 11;
-            PatientBilling.Text = "Patient Billing";
-            PatientBilling.UseVisualStyleBackColor = true;
-            PatientBilling.Click += PatientBilling_Click;
             // 
             // MakeAccount
             // 
@@ -208,7 +221,7 @@
             // female
             // 
             female.AutoSize = true;
-            female.Location = new Point(395, 188);
+            female.Location = new Point(411, 248);
             female.Name = "female";
             female.Size = new Size(78, 24);
             female.TabIndex = 7;
@@ -219,7 +232,7 @@
             // male
             // 
             male.AutoSize = true;
-            male.Location = new Point(491, 188);
+            male.Location = new Point(556, 248);
             male.Name = "male";
             male.Size = new Size(63, 24);
             male.TabIndex = 8;
@@ -232,7 +245,7 @@
             civilstatus.DropDownStyle = ComboBoxStyle.DropDownList;
             civilstatus.FormattingEnabled = true;
             civilstatus.Items.AddRange(new object[] { "Single", "Married", "Widowed", "Separated", "" });
-            civilstatus.Location = new Point(560, 188);
+            civilstatus.Location = new Point(297, 286);
             civilstatus.Name = "civilstatus";
             civilstatus.Size = new Size(151, 28);
             civilstatus.TabIndex = 9;
@@ -241,7 +254,7 @@
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 14F);
-            label1.Location = new Point(253, 0);
+            label1.Location = new Point(253, 12);
             label1.Name = "label1";
             label1.Size = new Size(220, 32);
             label1.TabIndex = 10;
@@ -250,7 +263,7 @@
             // 
             // reason
             // 
-            reason.Location = new Point(297, 286);
+            reason.Location = new Point(297, 449);
             reason.Multiline = true;
             reason.Name = "reason";
             reason.PlaceholderText = "Reason";
@@ -259,7 +272,7 @@
             // 
             // Register
             // 
-            Register.Location = new Point(297, 422);
+            Register.Location = new Point(297, 590);
             Register.Name = "Register";
             Register.Size = new Size(94, 29);
             Register.TabIndex = 12;
@@ -272,12 +285,12 @@
             PatientID.Location = new Point(297, 137);
             PatientID.Name = "PatientID";
             PatientID.PlaceholderText = "Patient ID";
-            PatientID.Size = new Size(322, 27);
+            PatientID.Size = new Size(454, 27);
             PatientID.TabIndex = 13;
             // 
             // address
             // 
-            address.Location = new Point(297, 245);
+            address.Location = new Point(297, 390);
             address.Name = "address";
             address.PlaceholderText = "Home Address";
             address.Size = new Size(454, 27);
@@ -310,6 +323,7 @@
             Text = "Form1";
             Load += Form1_Load;
             panel1.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)pictureBox5).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
@@ -336,11 +350,12 @@
         private Button Register;
         private TextBox PatientID;
         private TextBox address;
-        private Button PatientBilling;
         private PictureBox pictureBox1;
         private Button PatientRegistration;
         private PictureBox pictureBox2;
         private PictureBox pictureBox3;
         private PictureBox pictureBox4;
+        private Button PatientHistory1;
+        private PictureBox pictureBox5;
     }
 }
