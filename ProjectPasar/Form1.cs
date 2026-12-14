@@ -22,7 +22,7 @@ namespace ProjectPasar
 
 
         //   public string FileName = Path.GetFullPath(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, @"..\..\..\Caretrust.json"));
-        public string FileName = "CareTrust.json";
+        public string FileName = "CareTrust1.json";
         public    List<PatientProperties> list = new List<PatientProperties>();
 
         public List<PatientProperties> LoadPatient()

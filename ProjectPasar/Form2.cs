@@ -17,7 +17,7 @@ namespace ProjectPasar
     {
 
         //  public string FileName = Path.GetFullPath(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, @"..\..\..\Caretrust.json"));
-        public string FileName = "CareTrust.json";
+        public string FileName = "CareTrust1.json";
         public List<PatientProperties>? list = new List<PatientProperties>();
         public Form2()
         {
@@ -130,11 +130,7 @@ namespace ProjectPasar
                 }
 
 
-                if (!DateTime.TryParse(row.Cells[3].Value?.ToString(), out DateTime birthDate))
-                {
-                    MessageBox.Show("Invalid Birth Date!");
-                    return;
-                }
+             
 
 
                 if (!DateTime.TryParse(row.Cells[9].Value?.ToString(), out DateTime oras))
@@ -149,7 +145,7 @@ namespace ProjectPasar
                     Id = row.Cells[0].Value?.ToString(),
                     FullName = row.Cells[1].Value?.ToString(),
                     Age = age,
-                    BirthDate = birthDate.ToShortTimeString(),
+                    BirthDate = row.Cells[3].Value?.ToString(),
                     Gender = row.Cells[4].Value?.ToString(),
                     CivilStatus = row.Cells[5].Value?.ToString(),
                     Address = row.Cells[6].Value?.ToString(),
