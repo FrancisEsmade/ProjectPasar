@@ -23,11 +23,36 @@ namespace ProjectPasar
         {
             InitializeComponent();
             LoadPatients();
+            LoadStatusGrid();
         }
 
         private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
 
+        }
+
+        private void LoadStatusGrid()
+        {
+            if (!File.Exists(FileName)) return;
+
+            string json = File.ReadAllText(FileName);
+            List<PatientProperties> patientList = JsonSerializer.Deserialize<List<PatientProperties>>(json)
+                                                  ?? new List<PatientProperties>();
+
+
+            dataGridView2.Rows.Clear();
+
+
+            foreach (var patient in patientList)
+            {
+                dataGridView2.Rows.Add(
+                    patient.Id,
+                    patient.FullName,
+                    patient.Status,
+                    patient.ADmission,
+                    patient.Room
+                );
+            }
         }
 
         public void LoadPatients()
@@ -304,19 +329,158 @@ namespace ProjectPasar
 
 
         }
-        public void Print()
-        {
-            string read = File.ReadAllText(FileName);
-            list = JsonSerializer.Deserialize<List<PatientProperties>>(read);
 
-            foreach (var patient in list)
-            {
-
-            }
-        }
         private void add_Click(object sender, EventArgs e)
         {
-            
+
+        }
+
+        private void Add2_Click_1(object sender, EventArgs e)
+        {
+            dataGridView2.EndEdit();
+
+            if (!File.Exists(FileName))
+            {
+                MessageBox.Show("CareTrust.json file not found!");
+                return;
+            }
+
+            string existingJson = File.ReadAllText(FileName);
+            List<PatientProperties> patientList = JsonSerializer.Deserialize<List<PatientProperties>>(existingJson)
+                                                  ?? new List<PatientProperties>();
+
+            bool hasChanges = false;
+
+            foreach (DataGridViewRow row in dataGridView2.Rows)
+            {
+                if (row.IsNewRow) continue;
+
+                string id = row.Cells[0].Value?.ToString(); 
+                if (string.IsNullOrWhiteSpace(id)) continue;
+
+              
+                PatientProperties existingPatient = patientList.FirstOrDefault(p => p.Id == id);
+
+                if (existingPatient != null)
+                {
+                    string newStatus = row.Cells[2].Value?.ToString(); 
+                    string newRoom = row.Cells[4].Value?.ToString();   
+
+
+                    if (!string.IsNullOrWhiteSpace(newStatus))
+                    {
+                        existingPatient.Status = newStatus;
+                        hasChanges = true;
+                    }
+
+                    if (!string.IsNullOrWhiteSpace(newRoom))
+                    {
+                        existingPatient.Room = newRoom;
+                        hasChanges = true;
+                    }
+                }
+            }
+
+            if (!hasChanges)
+            {
+                MessageBox.Show("Walay matching Patient ID o walay bag-ong Status/Room nga gi-input.");
+                return;
+            }
+
+
+            var options = new JsonSerializerOptions
+            {
+                WriteIndented = true
+            };
+
+            string updatedJson = JsonSerializer.Serialize(patientList, options);
+            File.WriteAllText(FileName, updatedJson);
+
+            list = patientList;
+            LoadPatients();
+
+            MessageBox.Show("Patient Status and Room successfully add");
+        }
+
+        private void ExitRecords_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+        private void Update2_Click(object sender, EventArgs e)
+        {
+            dataGridView2.EndEdit();
+
+            if (!File.Exists(FileName))
+            {
+                MessageBox.Show("CareTrust.json file not found!");
+                return;
+            }
+
+         
+            string existingJson = File.ReadAllText(FileName);
+            List<PatientProperties> patientList = JsonSerializer.Deserialize<List<PatientProperties>>(existingJson)
+                                                  ?? new List<PatientProperties>();
+
+            bool hasChanges = false;
+
+            foreach (DataGridViewRow row in dataGridView2.Rows)
+            {
+                if (row.IsNewRow) continue;
+
+               
+                string id = row.Cells[0].Value?.ToString(); 
+                if (string.IsNullOrWhiteSpace(id)) continue;
+
+                PatientProperties existingPatient = patientList.FirstOrDefault(p => p.Id == id);
+
+                if (existingPatient != null)
+                {
+                    string gridStatus = row.Cells[2].Value?.ToString()?.Trim();    
+                    string gridAdmission = row.Cells[3].Value?.ToString()?.Trim(); 
+                    string gridRoom = row.Cells[4].Value?.ToString()?.Trim();     
+
+                   
+                    if (!string.IsNullOrWhiteSpace(gridStatus) && gridStatus != existingPatient.Status)
+                    {
+                        existingPatient.Status = gridStatus;
+                        hasChanges = true;
+                    }
+
+                    if (!string.IsNullOrWhiteSpace(gridAdmission) && gridAdmission != existingPatient.ADmission)
+                    {
+                        existingPatient.ADmission = gridAdmission;
+                        hasChanges = true;
+                    }
+
+                    if (!string.IsNullOrWhiteSpace(gridRoom) && gridRoom != existingPatient.Room)
+                    {
+                        existingPatient.Room = gridRoom;
+                        hasChanges = true;
+                    }
+                }
+            }
+
+            if (!hasChanges)
+            {
+                MessageBox.Show("Walay nabag-o sa Status, Admission, o Room.");
+                return;
+            }
+
+           
+            var options = new JsonSerializerOptions
+            {
+                WriteIndented = true
+            };
+
+            string updatedJson = JsonSerializer.Serialize(patientList, options);
+            File.WriteAllText(FileName, updatedJson);
+
+            list = patientList;
+            LoadPatients();
+            LoadStatusGrid();
+
+            MessageBox.Show("Patient record successfully updated!");
         }
     }
 

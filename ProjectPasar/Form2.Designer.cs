@@ -58,6 +58,14 @@
             label2 = new Label();
             Zero = new Label();
             ExitRecords = new Button();
+            dataGridView2 = new DataGridView();
+            Add2 = new Button();
+            Update2 = new Button();
+            IDroom = new DataGridViewTextBoxColumn();
+            Fullnameroom = new DataGridViewTextBoxColumn();
+            Statusroom = new DataGridViewTextBoxColumn();
+            Admissionroom = new DataGridViewTextBoxColumn();
+            Roomroom = new DataGridViewTextBoxColumn();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
@@ -65,6 +73,7 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridView2).BeginInit();
             SuspendLayout();
             // 
             // dataGridView1
@@ -336,12 +345,81 @@
             ExitRecords.TabIndex = 9;
             ExitRecords.Text = "Exit";
             ExitRecords.UseVisualStyleBackColor = true;
+            ExitRecords.Click += ExitRecords_Click;
+            // 
+            // dataGridView2
+            // 
+            dataGridView2.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridView2.Columns.AddRange(new DataGridViewColumn[] { IDroom, Fullnameroom, Statusroom, Admissionroom, Roomroom });
+            dataGridView2.Location = new Point(256, 406);
+            dataGridView2.Name = "dataGridView2";
+            dataGridView2.RowHeadersWidth = 51;
+            dataGridView2.Size = new Size(697, 188);
+            dataGridView2.TabIndex = 10;
+            // 
+            // Add2
+            // 
+            Add2.Location = new Point(256, 634);
+            Add2.Name = "Add2";
+            Add2.Size = new Size(191, 29);
+            Add2.TabIndex = 11;
+            Add2.Text = "Add Status or Room";
+            Add2.UseVisualStyleBackColor = true;
+            Add2.Click += Add2_Click_1;
+            // 
+            // Update2
+            // 
+            Update2.Location = new Point(453, 634);
+            Update2.Name = "Update2";
+            Update2.Size = new Size(94, 29);
+            Update2.TabIndex = 12;
+            Update2.Text = "Update";
+            Update2.UseVisualStyleBackColor = true;
+            Update2.Click += Update2_Click;
+            // 
+            // IDroom
+            // 
+            IDroom.HeaderText = "ID";
+            IDroom.MinimumWidth = 6;
+            IDroom.Name = "IDroom";
+            IDroom.Width = 70;
+            // 
+            // Fullnameroom
+            // 
+            Fullnameroom.HeaderText = "Full Name";
+            Fullnameroom.MinimumWidth = 6;
+            Fullnameroom.Name = "Fullnameroom";
+            Fullnameroom.Width = 200;
+            // 
+            // Statusroom
+            // 
+            Statusroom.HeaderText = "Status";
+            Statusroom.MinimumWidth = 6;
+            Statusroom.Name = "Statusroom";
+            Statusroom.Width = 125;
+            // 
+            // Admissionroom
+            // 
+            Admissionroom.HeaderText = "Addmission";
+            Admissionroom.MinimumWidth = 6;
+            Admissionroom.Name = "Admissionroom";
+            Admissionroom.Width = 125;
+            // 
+            // Roomroom
+            // 
+            Roomroom.HeaderText = "Room";
+            Roomroom.MinimumWidth = 6;
+            Roomroom.Name = "Roomroom";
+            Roomroom.Width = 125;
             // 
             // Form2
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1793, 699);
+            Controls.Add(Update2);
+            Controls.Add(Add2);
+            Controls.Add(dataGridView2);
             Controls.Add(ExitRecords);
             Controls.Add(Zero);
             Controls.Add(label2);
@@ -364,6 +442,7 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridView2).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -399,5 +478,13 @@
         private DataGridViewTextBoxColumn Timepatient;
         private PictureBox pictureBox5;
         private Button ExitRecords;
+        private DataGridView dataGridView2;
+        private Button Add2;
+        private Button Update2;
+        private DataGridViewTextBoxColumn IDroom;
+        private DataGridViewTextBoxColumn Fullnameroom;
+        private DataGridViewTextBoxColumn Statusroom;
+        private DataGridViewTextBoxColumn Admissionroom;
+        private DataGridViewTextBoxColumn Roomroom;
     }
 }

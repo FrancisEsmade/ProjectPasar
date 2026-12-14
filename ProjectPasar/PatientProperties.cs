@@ -30,8 +30,6 @@ namespace ProjectPasar
         public string? Room {  get; set; }
       
 
-        public DateTime  HistoryTime{get;set;} = DateAndTime.Now;
-
 
 
 

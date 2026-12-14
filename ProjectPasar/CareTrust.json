@@ -11,8 +11,22 @@
     "ContactNumber": "09435345453",
     "Oras": "2026-12-12T17:36:56",
     "ADmission": "Admitted",
-    "Status": null,
-    "Room": null,
-    "HistoryTime": "2026-12-12T17:37:41.8008767+08:00"
+    "Status": "Paid",
+    "Room": "12"
+  },
+  {
+    "Id": "P-002",
+    "FullName": "Mark Bendijo",
+    "Age": 19,
+    "BirthDate": "October 23,2007",
+    "Gender": "Male",
+    "CivilStatus": "Single",
+    "Address": "Dipolog City",
+    "Reason": "Sakit sa Tiyan",
+    "ContactNumber": "09234234234",
+    "Oras": "2026-12-14T08:23:10.6108314+08:00",
+    "ADmission": "Discharge",
+    "Status": "Unpaid",
+    "Room": "13"
   }
 ]
