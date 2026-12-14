@@ -55,6 +55,7 @@
             PasswordLogin.PlaceholderText = "Password";
             PasswordLogin.Size = new Size(351, 36);
             PasswordLogin.TabIndex = 3;
+            PasswordLogin.UseSystemPasswordChar = true;
             // 
             // loginbtn
             // 
