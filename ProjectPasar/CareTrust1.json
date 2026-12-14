@@ -10,8 +10,8 @@
     "Reason": "ddfsdfds",
     "ContactNumber": "09836342342",
     "Oras": "2026-12-14T09:27:43",
-    "ADmission": "Admitted",
-    "Status": null,
-    "Room": null
+    "ADmission": "DISCHARGE",
+    "Status": "Paid",
+    "Room": "9"
   }
 ]

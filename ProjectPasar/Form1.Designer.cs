@@ -35,8 +35,6 @@
             contactnumber = new TextBox();
             dateofbirth = new TextBox();
             panel1 = new Panel();
-            pictureBox5 = new PictureBox();
-            PatientHistory1 = new Button();
             pictureBox4 = new PictureBox();
             pictureBox3 = new PictureBox();
             pictureBox2 = new PictureBox();
@@ -53,7 +51,6 @@
             PatientID = new TextBox();
             address = new TextBox();
             panel1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
@@ -106,8 +103,6 @@
             // panel1
             // 
             panel1.BackColor = Color.White;
-            panel1.Controls.Add(pictureBox5);
-            panel1.Controls.Add(PatientHistory1);
             panel1.Controls.Add(pictureBox4);
             panel1.Controls.Add(pictureBox3);
             panel1.Controls.Add(pictureBox2);
@@ -120,26 +115,6 @@
             panel1.Size = new Size(252, 674);
             panel1.TabIndex = 6;
             panel1.Paint += panel1_Paint;
-            // 
-            // pictureBox5
-            // 
-            pictureBox5.Image = (Image)resources.GetObject("pictureBox5.Image");
-            pictureBox5.Location = new Point(3, 460);
-            pictureBox5.Name = "pictureBox5";
-            pictureBox5.Size = new Size(66, 67);
-            pictureBox5.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBox5.TabIndex = 19;
-            pictureBox5.TabStop = false;
-            // 
-            // PatientHistory1
-            // 
-            PatientHistory1.Location = new Point(67, 460);
-            PatientHistory1.Name = "PatientHistory1";
-            PatientHistory1.Size = new Size(182, 67);
-            PatientHistory1.TabIndex = 18;
-            PatientHistory1.Text = "Patient History";
-            PatientHistory1.UseVisualStyleBackColor = true;
-            PatientHistory1.Click += PatientHistory1_Click;
             // 
             // pictureBox4
             // 
@@ -323,7 +298,6 @@
             Text = "Form1";
             Load += Form1_Load;
             panel1.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)pictureBox5).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
@@ -355,7 +329,5 @@
         private PictureBox pictureBox2;
         private PictureBox pictureBox3;
         private PictureBox pictureBox4;
-        private Button PatientHistory1;
-        private PictureBox pictureBox5;
     }
 }

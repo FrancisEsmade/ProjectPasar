@@ -154,13 +154,13 @@ namespace ProjectPasar
                 MessageBox.Show("Must choose Gender");
             }
 
-
+          
 
             patient.CivilStatus = civilstatus.Text;
-            patient.Address = address.Text;
+           
             patient.Reason = reason.Text;
 
-            if (string.IsNullOrEmpty(contactnumber.Text))
+            if (string.IsNullOrWhiteSpace(contactnumber.Text))
             {
                 MessageBox.Show("Must input number contact");
             }
@@ -171,7 +171,25 @@ namespace ProjectPasar
 
             }
 
-            list.Add(patient);
+            if(string.IsNullOrWhiteSpace(address.Text))
+            {
+                MessageBox.Show("Must Enter a Home address");
+            }
+            else
+            {
+                patient.Address = address.Text;
+
+            }
+
+
+            if(string.IsNullOrWhiteSpace(PatientID.Text) || string.IsNullOrWhiteSpace(fullname.Text)|| string.IsNullOrWhiteSpace(age.Text) || string.IsNullOrWhiteSpace(dateofbirth.Text) || string.IsNullOrWhiteSpace(address.Text)|| string.IsNullOrWhiteSpace(reason.Text))
+            {
+                MessageBox.Show("Must input them all");
+            }
+            {
+                list.Add(patient);
+            }
+               
 
 
             string Json = JsonSerializer.Serialize(list, new JsonSerializerOptions { WriteIndented = true });

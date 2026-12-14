@@ -45,12 +45,10 @@
             Searchbox = new TextBox();
             Search = new Button();
             panel1 = new Panel();
-            pictureBox5 = new PictureBox();
             pictureBox4 = new PictureBox();
             pictureBox2 = new PictureBox();
             pictureBox3 = new PictureBox();
             pictureBox1 = new PictureBox();
-            PatientHistory2 = new Button();
             Makeaccount = new Button();
             PatientRecordsrecords = new Button();
             Patientregistrationrecords = new Button();
@@ -59,16 +57,15 @@
             Zero = new Label();
             ExitRecords = new Button();
             dataGridView2 = new DataGridView();
-            Add2 = new Button();
-            Update2 = new Button();
             IDroom = new DataGridViewTextBoxColumn();
             Fullnameroom = new DataGridViewTextBoxColumn();
             Statusroom = new DataGridViewTextBoxColumn();
             Admissionroom = new DataGridViewTextBoxColumn();
             Roomroom = new DataGridViewTextBoxColumn();
+            Add2 = new Button();
+            Update2 = new Button();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             panel1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
@@ -198,12 +195,10 @@
             // panel1
             // 
             panel1.BackColor = Color.White;
-            panel1.Controls.Add(pictureBox5);
             panel1.Controls.Add(pictureBox4);
             panel1.Controls.Add(pictureBox2);
             panel1.Controls.Add(pictureBox3);
             panel1.Controls.Add(pictureBox1);
-            panel1.Controls.Add(PatientHistory2);
             panel1.Controls.Add(Makeaccount);
             panel1.Controls.Add(PatientRecordsrecords);
             panel1.Controls.Add(Patientregistrationrecords);
@@ -212,16 +207,6 @@
             panel1.Name = "panel1";
             panel1.Size = new Size(250, 699);
             panel1.TabIndex = 5;
-            // 
-            // pictureBox5
-            // 
-            pictureBox5.Image = (Image)resources.GetObject("pictureBox5.Image");
-            pictureBox5.Location = new Point(3, 501);
-            pictureBox5.Name = "pictureBox5";
-            pictureBox5.Size = new Size(73, 60);
-            pictureBox5.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBox5.TabIndex = 10;
-            pictureBox5.TabStop = false;
             // 
             // pictureBox4
             // 
@@ -266,16 +251,6 @@
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox1.TabIndex = 9;
             pictureBox1.TabStop = false;
-            // 
-            // PatientHistory2
-            // 
-            PatientHistory2.Location = new Point(75, 501);
-            PatientHistory2.Name = "PatientHistory2";
-            PatientHistory2.Size = new Size(175, 60);
-            PatientHistory2.TabIndex = 3;
-            PatientHistory2.Text = "Patient History";
-            PatientHistory2.UseVisualStyleBackColor = true;
-            PatientHistory2.Click += PatientHistory2_Click;
             // 
             // Makeaccount
             // 
@@ -357,26 +332,6 @@
             dataGridView2.Size = new Size(697, 188);
             dataGridView2.TabIndex = 10;
             // 
-            // Add2
-            // 
-            Add2.Location = new Point(256, 634);
-            Add2.Name = "Add2";
-            Add2.Size = new Size(191, 29);
-            Add2.TabIndex = 11;
-            Add2.Text = "Add Status or Room";
-            Add2.UseVisualStyleBackColor = true;
-            Add2.Click += Add2_Click_1;
-            // 
-            // Update2
-            // 
-            Update2.Location = new Point(453, 634);
-            Update2.Name = "Update2";
-            Update2.Size = new Size(94, 29);
-            Update2.TabIndex = 12;
-            Update2.Text = "Update";
-            Update2.UseVisualStyleBackColor = true;
-            Update2.Click += Update2_Click;
-            // 
             // IDroom
             // 
             IDroom.HeaderText = "ID";
@@ -412,6 +367,26 @@
             Roomroom.Name = "Roomroom";
             Roomroom.Width = 125;
             // 
+            // Add2
+            // 
+            Add2.Location = new Point(256, 634);
+            Add2.Name = "Add2";
+            Add2.Size = new Size(191, 29);
+            Add2.TabIndex = 11;
+            Add2.Text = "Add Status or Room";
+            Add2.UseVisualStyleBackColor = true;
+            Add2.Click += Add2_Click_1;
+            // 
+            // Update2
+            // 
+            Update2.Location = new Point(453, 634);
+            Update2.Name = "Update2";
+            Update2.Size = new Size(94, 29);
+            Update2.TabIndex = 12;
+            Update2.Text = "Update";
+            Update2.UseVisualStyleBackColor = true;
+            Update2.Click += Update2_Click;
+            // 
             // Form2
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -437,7 +412,6 @@
             Load += Form2_Load;
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             panel1.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)pictureBox5).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
@@ -456,7 +430,6 @@
         private Button Search;
         private Panel panel1;
         private Label label1;
-        private Button PatientHistory2;
         private Button Makeaccount;
         private Button PatientRecordsrecords;
         private Button Patientregistrationrecords;
@@ -476,7 +449,6 @@
         private DataGridViewTextBoxColumn Contactnumberpatient;
         private DataGridViewTextBoxColumn Reasonpatient;
         private DataGridViewTextBoxColumn Timepatient;
-        private PictureBox pictureBox5;
         private Button ExitRecords;
         private DataGridView dataGridView2;
         private Button Add2;

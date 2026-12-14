@@ -39,13 +39,14 @@ namespace ProjectPasar
         }
         private void GoToLogin()
         {
-            Login login = new Login();
-
-            login.FormClosed += (s, args) => this.Close();
-
-            login.Show();
-
-            this.Hide();
+            Control parentPanel = this.Parent;
+            if (parentPanel != null)
+            {
+                parentPanel.Controls.Clear();
+                Login loginControl = new Login();
+                loginControl.Dock = DockStyle.Fill;
+                parentPanel.Controls.Add(loginControl);
+            }
         }
 
         private object Close()

@@ -5,5 +5,33 @@
     "UserNameSignUp": "Villejo",
     "PasswordSignUp": "Villejo_123",
     "Gender": "Male"
+  },
+  {
+    "FullNameSignUp": "Ken T. Sastre",
+    "AgeSignUp": 19,
+    "UserNameSignUp": "Doc Ken",
+    "PasswordSignUp": "2007",
+    "Gender": "Male"
+  },
+  {
+    "FullNameSignUp": "Mark Bendijo",
+    "AgeSignUp": 19,
+    "UserNameSignUp": "Bendijo",
+    "PasswordSignUp": "Bendijo_123",
+    "Gender": "Male"
+  },
+  {
+    "FullNameSignUp": "Rayan",
+    "AgeSignUp": 19,
+    "UserNameSignUp": "Hussin",
+    "PasswordSignUp": "Hussin123",
+    "Gender": "Male"
+  },
+  {
+    "FullNameSignUp": "Myco",
+    "AgeSignUp": 19,
+    "UserNameSignUp": "Rotc",
+    "PasswordSignUp": "Rotc_123",
+    "Gender": "Male"
   }
 ]

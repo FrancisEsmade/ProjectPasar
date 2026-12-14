@@ -92,7 +92,7 @@
             // 
             FemaleSignup.AutoSize = true;
             FemaleSignup.Font = new Font("Segoe UI", 11F);
-            FemaleSignup.Location = new Point(261, 334);
+            FemaleSignup.Location = new Point(271, 344);
             FemaleSignup.Name = "FemaleSignup";
             FemaleSignup.Size = new Size(93, 29);
             FemaleSignup.TabIndex = 5;
